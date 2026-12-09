@@ -14,11 +14,11 @@ x install sag
 
 ## Code insight
 
-Total: **6,191** lines of code across **44** files in the top 5 languages.
+Total: **6,592** lines of code across **47** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,049 | 75 | 590 | 35 |
+| Go | 5,450 | 89 | 615 | 38 |
 | JavaScript | 816 | 0 | 32 | 2 |
 | Svg | 144 | 11 | 15 | 1 |
 | Bash | 89 | 8 | 5 | 4 |
@@ -33,7 +33,7 @@ Total: **6,191** lines of code across **44** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.6` (2026-11-16)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-09
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **6,191** lines of code across **44** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 103
+- **Releases**: 11 · **Merged PRs**: 27 · **Open PRs**: 1 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 105
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 4 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-09 | 3 | 11 | 1 | 0 | 1 | 11 |
-| 90d | 2026-09-09 | 5 | 15 | 1 | 0 | 1 | 15 |
-| last180d | 2026-06-11 | 7 | 20 | 1 | 1 | 1 | 25 |
-| 360d | 2025-12-13 | 11 | 25 | 1 | 8 | 1 | 74 |
-| last720d | 2024-12-18 | 11 | 25 | 1 | 8 | 1 | 103 |
+| 30d | 2026-11-09 | 1 | 6 | 0 | 0 | 1 | 6 |
+| last60d | 2026-10-10 | 3 | 13 | 1 | 0 | 1 | 13 |
+| 90d | 2026-09-10 | 5 | 17 | 1 | 0 | 1 | 17 |
+| last180d | 2026-06-12 | 6 | 22 | 1 | 1 | 1 | 27 |
+| 360d | 2025-12-14 | 11 | 27 | 1 | 8 | 1 | 76 |
+| last720d | 2024-12-19 | 11 | 27 | 1 | 8 | 1 | 105 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for sag lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:09:23Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:46:12Z._
