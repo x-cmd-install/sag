@@ -33,27 +33,27 @@ Total: **6,592** lines of code across **47** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-12
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 589 · **Forks**: 63 · **Open issues**: 9 · **Contributors**: 6
+- **Stars**: 590 · **Forks**: 63 · **Open issues**: 9 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 30 · **Open PRs**: 1 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 108
+- **Releases**: 12 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 109
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 9 | 0 | 0 | 1 | 9 |
-| last60d | 2026-10-11 | 4 | 16 | 1 | 0 | 1 | 16 |
-| 90d | 2026-09-11 | 6 | 20 | 1 | 0 | 1 | 20 |
-| last180d | 2026-06-13 | 7 | 25 | 1 | 1 | 1 | 30 |
-| 360d | 2025-12-15 | 12 | 30 | 1 | 8 | 1 | 79 |
-| last720d | 2024-12-20 | 12 | 30 | 1 | 8 | 1 | 108 |
+| 30d | 2026-11-12 | 2 | 10 | 0 | 0 | 1 | 10 |
+| last60d | 2026-10-13 | 4 | 17 | 1 | 0 | 1 | 17 |
+| 90d | 2026-09-13 | 6 | 21 | 1 | 0 | 1 | 21 |
+| last180d | 2026-06-15 | 7 | 26 | 1 | 1 | 1 | 31 |
+| 360d | 2025-12-17 | 12 | 31 | 1 | 8 | 1 | 80 |
+| last720d | 2024-12-22 | 12 | 31 | 1 | 8 | 1 | 109 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for sag lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:37:29Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:57:52Z._
