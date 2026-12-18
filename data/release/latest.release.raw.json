@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3402625,
       "digest": "sha256:15547415eed0cd6f200ef0e9596b8336f92dd8d3534cabf14a6df74c1d11c10c",
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2026-12-09T19:14:53Z",
       "updated_at": "2026-12-09T19:14:54Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.5.0/sag_0.5.0_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3040223,
       "digest": "sha256:47b14af0fe6ed7eb884cd9f01f203137063292e829ab122698ef4e39d5afba79",
-      "download_count": 2336,
+      "download_count": 2545,
       "created_at": "2026-12-09T19:14:55Z",
       "updated_at": "2026-12-09T19:14:55Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.5.0/sag_0.5.0_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3330351,
       "digest": "sha256:affb0de6b16f065e5ee80cc2f29159d1a5bef071908d8b5473f5e75f4c50fa1e",
-      "download_count": 1277,
+      "download_count": 1449,
       "created_at": "2026-12-09T19:14:56Z",
       "updated_at": "2026-12-09T19:14:56Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.5.0/sag_0.5.0_linux_amd64.tar.gz"
