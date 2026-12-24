@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3595381,
       "digest": "sha256:e79de482ef535afde74fdbac7cb9c8000dacc0d6c0f2403ebd1a6b12420d30cf",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-22T23:28:17Z",
       "updated_at": "2026-12-22T23:28:18Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3212128,
       "digest": "sha256:9121266a2301743dbb159f2436b0b730787c8a442c6381b89b16a3911ff2fa46",
-      "download_count": 231,
+      "download_count": 743,
       "created_at": "2026-12-22T23:28:18Z",
       "updated_at": "2026-12-22T23:28:19Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3522722,
       "digest": "sha256:6872efa484fbbc64c5afe0f1fc503e985faaf64524e5ddff22c88d973b8ecd9d",
-      "download_count": 70,
+      "download_count": 285,
       "created_at": "2026-12-22T23:28:20Z",
       "updated_at": "2026-12-22T23:28:20Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3171622,
       "digest": "sha256:61dd2218cee0d9a798ed6ad7f9e9c6627cfac47fbc9d654fde829f2347a09210",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-22T23:28:21Z",
       "updated_at": "2026-12-22T23:28:21Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_linux_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3563268,
       "digest": "sha256:9c1427dca7e3fa34ed11b7c87846bd0458eaaed6d234880db8b759d75aaf0324",
-      "download_count": 4,
+      "download_count": 12,
       "created_at": "2026-12-22T23:28:23Z",
       "updated_at": "2026-12-22T23:28:24Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_windows_amd64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 838,
       "digest": "sha256:ea13a8478753a7a304ae07c0bf79870496613ea67eac998b1dcc1b1164833ca4",
-      "download_count": 5,
+      "download_count": 10,
       "created_at": "2026-12-22T23:28:16Z",
       "updated_at": "2026-12-22T23:28:16Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/SHA256SUMS"
