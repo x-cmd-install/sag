@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3595381,
       "digest": "sha256:e79de482ef535afde74fdbac7cb9c8000dacc0d6c0f2403ebd1a6b12420d30cf",
-      "download_count": 24,
+      "download_count": 28,
       "created_at": "2026-12-22T23:28:17Z",
       "updated_at": "2026-12-22T23:28:18Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3212128,
       "digest": "sha256:9121266a2301743dbb159f2436b0b730787c8a442c6381b89b16a3911ff2fa46",
-      "download_count": 2072,
+      "download_count": 2283,
       "created_at": "2026-12-22T23:28:18Z",
       "updated_at": "2026-12-22T23:28:19Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3522722,
       "digest": "sha256:6872efa484fbbc64c5afe0f1fc503e985faaf64524e5ddff22c88d973b8ecd9d",
-      "download_count": 1173,
+      "download_count": 1340,
       "created_at": "2026-12-22T23:28:20Z",
       "updated_at": "2026-12-22T23:28:20Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6804395,
       "digest": "sha256:9796c5c60a2a2a96a1906a0cb4031d98fd1ca1d56a87f51a671c11b762dd0a1c",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-22T23:28:22Z",
       "updated_at": "2026-12-22T23:28:23Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_universal_darwin_all.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3563268,
       "digest": "sha256:9c1427dca7e3fa34ed11b7c87846bd0458eaaed6d234880db8b759d75aaf0324",
-      "download_count": 27,
+      "download_count": 29,
       "created_at": "2026-12-22T23:28:23Z",
       "updated_at": "2026-12-22T23:28:24Z",
       "browser_download_url": "https://github.com/steipete/sag/releases/download/v0.7.1/sag_0.7.1_windows_amd64.zip"
