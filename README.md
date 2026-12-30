@@ -48,12 +48,12 @@ Total: **9,636** lines of code across **66** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 6 | 24 | 0 | 0 | 0 | 24 |
-| last60d | 2026-10-30 | 7 | 27 | 1 | 1 | 0 | 27 |
-| 90d | 2026-09-30 | 9 | 34 | 1 | 1 | 0 | 34 |
-| last180d | 2026-07-02 | 11 | 40 | 1 | 1 | 0 | 42 |
-| 360d | 2026-01-03 | 15 | 47 | 1 | 8 | 0 | 78 |
-| last720d | 2025-01-08 | 17 | 48 | 1 | 9 | 0 | 126 |
+| 30d | 2026-11-30 | 6 | 24 | 0 | 0 | 0 | 24 |
+| last60d | 2026-10-31 | 7 | 27 | 1 | 1 | 0 | 27 |
+| 90d | 2026-10-01 | 9 | 34 | 1 | 1 | 0 | 34 |
+| last180d | 2026-07-03 | 11 | 40 | 1 | 1 | 0 | 42 |
+| 360d | 2026-01-04 | 15 | 47 | 1 | 8 | 0 | 78 |
+| last720d | 2025-01-09 | 17 | 48 | 1 | 9 | 0 | 126 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for sag lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:27:21Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:54:09Z._
